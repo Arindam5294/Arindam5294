@@ -33,6 +33,16 @@ Unravix is building the world's first **Confusion Graph**: a global map of where
 
 ---
 
+### 📆 Daily Builder portfolio
+
+I build **one original tool every day** and publish it in a public gallery. Every build ships tested, documented and demo-ready.
+
+[![Projects](https://img.shields.io/badge/View_the_gallery-projects-3CF2A6?style=for-the-badge)](https://github.com/Arindam5294/projects)
+
+**Latest:** 🌾 [KrishiTranslate](https://github.com/Arindam5294/projects/tree/main/projects/2026-12-09-krishi-translate) — turns English farm advisories into Hindi/regional-language handouts. [Live preview](https://arindam5294.github.io/projects/2026-12-09-krishi-translate/preview.html)
+
+---
+
 ### 🚀 Featured builds
 
 | Project | What it does | Stack |
@@ -49,6 +59,7 @@ Unravix is building the world's first **Confusion Graph**: a global map of where
 - **MCP tools and plugins:** small, composable tools AI agents can call
 - **Onchain data:** token risk, liquidity and holder signals across chains
 - **Community:** 6+ years in Web3 communities and ambassador programs
+- **Agri-tech:** tools for Indian farmers (irrigation, ET0, crop advisories)
 
 ### 🛠️ Toolbox
 
