@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Motion Studio by Swanix Labs. Launch videos from code. No AI slop.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#04070f"/>
+      <stop offset="0.55" stop-color="#071a2b"/>
+      <stop offset="1" stop-color="#0b0614"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22e6ff"/>
+      <stop offset="0.5" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#ff7a1a"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0;-1 0" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="2.2"/></filter>
+    <clipPath id="type"><rect x="120" y="196" width="0" height="50">
+      <animate attributeName="width" values="0;0;960;960;0" keyTimes="0;0.08;0.45;0.92;1" dur="9s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <style>
+      .t { font-family: 'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif; }
+      .streak { animation: run 2.6s linear infinite; }
+      .s2 { animation-duration: 1.9s; animation-delay: -0.7s; }
+      .s3 { animation-duration: 3.1s; animation-delay: -1.4s; }
+      .s4 { animation-duration: 2.2s; animation-delay: -1.9s; }
+      @keyframes run { from { transform: translateX(1300px); } to { transform: translateX(-500px); } }
+      .bolt { animation: flash 5s steps(1) infinite; opacity: 0; }
+      @keyframes flash { 0% {opacity:0} 61% {opacity:1} 62.5% {opacity:0} 64% {opacity:0.9} 65.5% {opacity:0} 100% {opacity:0} }
+      .caret { animation: blink 0.9s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+      .pulse { animation: pulse 2.4s ease-in-out infinite; transform-origin: 600px 120px; }
+      @keyframes pulse { 0%,100% { opacity: .85 } 50% { opacity: 1 } }
+    </style>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <!-- light pylons / speed streaks -->
+  <g opacity="0.85">
+    <rect class="streak" x="0" y="40" width="260" height="2" rx="1" fill="#22e6ff" filter="url(#soft)"/>
+    <rect class="streak s2" x="0" y="262" width="340" height="2" rx="1" fill="#ff7a1a" filter="url(#soft)"/>
+    <rect class="streak s3" x="0" y="88" width="180" height="1.5" rx="1" fill="#3b4bff" filter="url(#soft)"/>
+    <rect class="streak s4" x="0" y="232" width="220" height="1.5" rx="1" fill="#22e6ff" filter="url(#soft)"/>
+  </g>
+  <!-- lightning -->
+  <g class="bolt" filter="url(#glow)">
+    <polyline points="1060,0 1040,46 1068,70 1030,128 1058,150 1016,226" fill="none" stroke="#d6f3ff" stroke-width="3"/>
+    <polyline points="1040,46 1004,72 1012,96" fill="none" stroke="#d6f3ff" stroke-width="1.6"/>
+    <rect width="1200" height="300" rx="18" fill="#bfe9ff" opacity="0.06"/>
+  </g>
+  <text x="120" y="62" class="t" font-size="15" letter-spacing="6" fill="#7fe9ff" opacity="0.9">SWANIX LABS PRESENTS</text>
+  <g class="pulse" filter="url(#glow)">
+    <text x="116" y="150" class="t" font-size="84" font-weight="900" letter-spacing="2" fill="url(#title)">MOTION STUDIO</text>
+  </g>
+  <g clip-path="url(#type)">
+    <text x="120" y="232" class="t" font-size="34" font-weight="600" fill="#e8f6ff">Launch videos from code. <tspan fill="#ff9a4a">No AI slop.</tspan></text>
+  </g>
+  <rect class="caret" x="122" y="206" width="3" height="32" fill="#22e6ff">
+    <animate attributeName="x" values="122;122;835;835;122" keyTimes="0;0.08;0.45;0.92;1" dur="9s" repeatCount="indefinite"/>
+  </rect>
+  <text x="1080" y="285" class="t" font-size="12" fill="#5f7a90" text-anchor="end">physics · particles · lightning · afterimage · Blender · Remotion</text>
+</svg>

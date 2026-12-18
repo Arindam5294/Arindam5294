@@ -13,6 +13,30 @@ I ship small, working products, and Unravix is the big one.
 
 ---
 
+### 🎬 New: Motion Studio by Swanix Labs
+
+<div align="center">
+
+<a href="https://github.com/Arindam5294/swanix-autopilot/tree/main/motionstudio"><img src="./motion-studio/hero-header.svg" alt="Motion Studio by Swanix Labs: launch videos from code. No AI slop." width="100%"/></a>
+
+<a href="https://github.com/Arindam5294/swanix-autopilot/tree/main/motionstudio"><img src="./motion-studio/hero.gif" alt="Hero shot rendered by Motion Studio: a neon-suited runner bursts through glass in slow motion with lightning, afterimages and sparks" width="280"/></a>
+
+**Launch videos from code. No AI slop.**
+A JSON brief goes in, a finished MP4 comes out: real physics, real light, Blender and Remotion on free GitHub runners. $0, zero AI imagery.
+
+<img src="./motion-studio/fx-shatter.gif" width="130" alt="Glass shatter"/> <img src="./motion-studio/fx-lightning.gif" width="130" alt="Lightning"/> <img src="./motion-studio/fx-afterimage.gif" width="130" alt="Afterimage trail"/> <img src="./motion-studio/fx-post.gif" width="130" alt="Physics and film post"/>
+
+| 💥 Physics & shatter | ⚡ Lightning & afterimages | 🧍 3D characters | 🎥 Camera shake & slow-mo | 🎞️ Film post |
+|:-:|:-:|:-:|:-:|:-:|
+| Voronoi glass, collapses, debris | bolts, arcs, speed ghosts | rigged CC0 bodies, neon / toon styles | real handheld captures, speed ramps | haze, glow, DoF, motion blur |
+
+[![Open Motion Studio](https://img.shields.io/badge/Open-Motion_Studio-22E6FF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/Arindam5294/swanix-autopilot/tree/main/motionstudio)
+[![Run it](https://img.shields.io/badge/▶_Run-Motion_FX-FF7A1A?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/Arindam5294/swanix-autopilot/actions/workflows/motion-fx.yml)
+
+</div>
+
+---
+
 ### ⭐ Signature project: Unravix
 
 <div align="center">
