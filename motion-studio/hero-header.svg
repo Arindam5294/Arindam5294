@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Motion Studio by Swanix Labs. Launch videos from code. No AI slop.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Motion Studio 2 by Swanix Labs. Type a story, get a film with real 3D humans. No AI slop.">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#04070f"/>
@@ -48,15 +48,19 @@
     <polyline points="1040,46 1004,72 1012,96" fill="none" stroke="#d6f3ff" stroke-width="1.6"/>
     <rect width="1200" height="300" rx="18" fill="#bfe9ff" opacity="0.06"/>
   </g>
-  <text x="120" y="62" class="t" font-size="15" letter-spacing="6" fill="#7fe9ff" opacity="0.9">SWANIX LABS PRESENTS</text>
+  <text x="120" y="62" class="t" font-size="15" letter-spacing="6" fill="#7fe9ff" opacity="0.9">SWANIX LABS PRESENTS · V2</text>
   <g class="pulse" filter="url(#glow)">
     <text x="116" y="150" class="t" font-size="84" font-weight="900" letter-spacing="2" fill="url(#title)">MOTION STUDIO</text>
   </g>
   <g clip-path="url(#type)">
-    <text x="120" y="232" class="t" font-size="34" font-weight="600" fill="#e8f6ff">Launch videos from code. <tspan fill="#ff9a4a">No AI slop.</tspan></text>
+    <text x="120" y="232" class="t" font-size="34" font-weight="600" fill="#e8f6ff">Type a story. Get a film. <tspan fill="#ff9a4a">No AI slop.</tspan></text>
   </g>
   <rect class="caret" x="122" y="206" width="3" height="32" fill="#22e6ff">
-    <animate attributeName="x" values="122;122;835;835;122" keyTimes="0;0.08;0.45;0.92;1" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="x" values="122;122;845;845;122" keyTimes="0;0.08;0.45;0.92;1" dur="9s" repeatCount="indefinite"/>
   </rect>
-  <text x="1080" y="285" class="t" font-size="12" fill="#5f7a90" text-anchor="end">physics · particles · lightning · afterimage · Blender · Remotion</text>
+  <text x="1080" y="285" class="t" font-size="12" fill="#5f7a90" text-anchor="end">real 3D humans · mocap acting · CC0 sets · narration · physics FX · Blender</text>
+  <g transform="translate(1010,228)" opacity="0.9">
+    <rect x="-82" y="-24" width="164" height="34" rx="17" fill="none" stroke="#22e6ff" stroke-width="1.5"/>
+    <text x="0" y="-1" class="t" font-size="15" font-weight="800" fill="#22e6ff" text-anchor="middle" letter-spacing="2">REAL HUMANS</text>
+  </g>
 </svg>

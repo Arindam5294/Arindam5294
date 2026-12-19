@@ -13,25 +13,35 @@ I ship small, working products, and Unravix is the big one.
 
 ---
 
-### 🎬 New: Motion Studio by Swanix Labs
+### 🎬 New: Motion Studio 2 by Swanix Labs
 
 <div align="center">
 
-<a href="https://github.com/Arindam5294/swanix-autopilot/tree/main/motionstudio"><img src="./motion-studio/hero-header.svg" alt="Motion Studio by Swanix Labs: launch videos from code. No AI slop." width="100%"/></a>
+<a href="https://github.com/Arindam5294/swanix-autopilot/tree/main/motionstudio"><img src="./motion-studio/hero-header.svg" alt="Motion Studio 2 by Swanix Labs: type a story, get a film with real 3D humans. No AI slop." width="100%"/></a>
 
-<a href="https://github.com/Arindam5294/swanix-autopilot/tree/main/motionstudio"><img src="./motion-studio/hero.gif" alt="Hero shot rendered by Motion Studio: a neon-suited runner bursts through glass in slow motion with lightning, afterimages and sparks" width="280"/></a>
+<a href="https://github.com/Arindam5294/swanix-autopilot/blob/main/docs/motion-human/HANDOFF.md"><img src="./motion-studio/human-demo.gif" alt="Motion Studio 2 demo: a man in a red jacket walks down a street and waves, then a woman in a blue dress stands in an office and explains her plan with her hands" width="100%"/></a>
 
-**Launch videos from code. No AI slop.**
-A JSON brief goes in, a finished MP4 comes out: real physics, real light, Blender and Remotion on free GitHub runners. $0, zero AI imagery.
+**Type a story in Hindi, Hinglish or English. Get a short film with real 3D people acting it out.**
+A director writes the script, casts the characters and dresses them, puts every scene on its own set, makes them act with real motion capture, frames each shot safely and narrates over the action. Free GitHub runners, $0, zero AI imagery.
 
-<img src="./motion-studio/fx-shatter.gif" width="130" alt="Glass shatter"/> <img src="./motion-studio/fx-lightning.gif" width="130" alt="Lightning"/> <img src="./motion-studio/fx-afterimage.gif" width="130" alt="Afterimage trail"/> <img src="./motion-studio/fx-post.gif" width="130" alt="Physics and film post"/>
+`prompt` → `script` → `cast + outfits` → `sets` → `mocap acting` → `camera + safety check` → `narration` → `MP4`
 
-| 💥 Physics & shatter | ⚡ Lightning & afterimages | 🧍 3D characters | 🎥 Camera shake & slow-mo | 🎞️ Film post |
-|:-:|:-:|:-:|:-:|:-:|
-| Voronoi glass, collapses, debris | bolts, arcs, speed ghosts | rigged CC0 bodies, neon / toon styles | real handheld captures, speed ramps | haze, glow, DoF, motion blur |
+<img src="./motion-studio/human-walk.gif" width="250" alt="Realistic 3D human walking toward the camera, real motion capture"/> <img src="./motion-studio/human-cast.jpg" width="560" alt="Cast: red jacket, blue dress, black suit, orange tee, an older heavier man"/>
+
+<img src="./motion-studio/human-sets.jpg" width="820" alt="Sets: street, night street, forest, office, rooftop, room"/>
+
+| 🧍 Real 3D humans | 🎭 Mocap acting | 👗 Cast & outfits | 🌆 Sets & mood light | 🎥 Safe camera | 🗣️ Narration |
+|:-:|:-:|:-:|:-:|:-:|:-:|
+| CC0 bodies, relaxed hands | walk, run, talk, wave, sit, punch, celebrate… | ages, builds, skin tones, any colour | street, office, forest, rooftop… | framed by shot size, never inside a body | Hindi / Hinglish / English over the action |
+
+<sub>Still in the box: the v1 FX engine.</sub><br/>
+<img src="./motion-studio/hero.gif" width="150" alt="Hero shot: neon runner bursts through glass"/> <img src="./motion-studio/fx-shatter.gif" width="110" alt="Glass shatter"/> <img src="./motion-studio/fx-lightning.gif" width="110" alt="Lightning"/> <img src="./motion-studio/fx-afterimage.gif" width="110" alt="Afterimage trail"/> <img src="./motion-studio/fx-post.gif" width="110" alt="Physics and film post"/>
 
 [![Open Motion Studio](https://img.shields.io/badge/Open-Motion_Studio-22E6FF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/Arindam5294/swanix-autopilot/tree/main/motionstudio)
-[![Run it](https://img.shields.io/badge/▶_Run-Motion_FX-FF7A1A?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/Arindam5294/swanix-autopilot/actions/workflows/motion-fx.yml)
+[![Write a film](https://img.shields.io/badge/▶_Write-a_film-FF7A1A?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/Arindam5294/swanix-autopilot/actions/workflows/motion-human-director.yml)
+[![Run FX](https://img.shields.io/badge/▶_Run-Motion_FX-3B4BFF?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/Arindam5294/swanix-autopilot/actions/workflows/motion-fx.yml)
+
+<sub>Humans & sets: MakeHuman and Poly Haven (CC0). Motion: CMU Graphics Lab Motion Capture Database (mocap.cs.cmu.edu, NSF EIA-0196217).</sub>
 
 </div>
 
